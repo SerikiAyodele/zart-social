@@ -1,0 +1,36 @@
+name: Post to Instagram
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 min; post.py only posts what is due
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "Post one now, e.g. d22-1 (leave empty for normal run)"
+        required: false
+concurrency: post
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post what is due
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          BASE_URL: ${{ vars.BASE_URL }}
+          AUTOPOST_ENABLED: ${{ vars.AUTOPOST_ENABLED }}
+        run: |
+          if [ -n "${{ github.event.inputs.key }}" ]; then
+            python3 autopost/post.py --key "${{ github.event.inputs.key }}"
+          else
+            python3 autopost/post.py --window 120
+          fi
+      - name: Save posted.log
+        if: always()
+        run: |
+          git config user.name "zart-autopost"
+          git config user.email "zart-autopost@users.noreply.github.com"
+          git add autopost/posted.log 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "log posted" && git push)
