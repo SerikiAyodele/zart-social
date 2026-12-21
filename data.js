@@ -15,7 +15,7 @@ window.ZART_FEED={
   "job": null,
   "format": "Post",
   "headline": "Something new for your home.",
-  "caption": "On Monday, Zart goes live for its first early testers in Lekki, Victoria Island and Ikoyi. One app for plumbing, electrical, carpentry and cleaning.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
+  "caption": "On Monday, Zart goes live for its first early testers in Lagos. One app for plumbing, electrical, carpentry and cleaning.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
  },
  "d21-2": {
   "style": "motion",
@@ -42,7 +42,7 @@ window.ZART_FEED={
   "kicker": "28 December",
   "headline": "Live for early testers next Monday.",
   "format": "Post",
-  "caption": "On Monday 28 December, Zart goes live for a small group of early testers in Lekki, Victoria Island and Ikoyi.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
+  "caption": "On Monday 28 December, Zart goes live for a small group of early testers in Lagos.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
  },
  "d22-1": {
   "art": "a-cleaner",
@@ -319,7 +319,7 @@ window.ZART_FEED={
   "bg": "ink",
   "kicker": "Soft launch",
   "headline": "Tomorrow.",
-  "sub": "Live for early testers. Lekki, VI and Ikoyi.",
+  "sub": "Live for early testers in Lagos.",
   "format": "Post",
   "day": 27,
   "slot": 3,
@@ -343,7 +343,7 @@ window.ZART_FEED={
   "job": null,
   "format": "Post",
   "headline": "Zart is open.",
-  "caption": "Zart is live for early testers in Lekki, Victoria Island and Ikoyi. We're starting small so we can look after every booking.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
+  "caption": "Zart is live for early testers in Lagos. We're starting small so we can look after every booking.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
  },
  "d28-2": {
   "day": 28,
@@ -379,7 +379,7 @@ window.ZART_FEED={
   "bg": "ink",
   "kicker": "28 December 2026",
   "headline": "Open.",
-  "sub": "Early testers. Lekki, VI and Ikoyi.",
+  "sub": "Early testers. Lagos.",
   "format": "Post",
   "caption": "Zart is live for early testers. We're starting small.\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1"
  },
@@ -822,7 +822,7 @@ window.ZART_FEED={
   "art": "a-carpenter",
   "headline": "January moves start here.",
   "format": "Post",
-  "caption": "New place in Lekki, VI or Ikoyi? Get the wardrobe up before the boxes take over.\n\nHow to book:\n1. Open Zart and tap \"Wardrobe install\"\n2. Add the details, date and location\n3. Submit. We'll match you with an artisan\n4. Check your quote and pay securely in the app\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
+  "caption": "New place in Lagos? Get the wardrobe up before the boxes take over.\n\nHow to book:\n1. Open Zart and tap \"Wardrobe install\"\n2. Add the details, date and location\n3. Submit. We'll match you with an artisan\n4. Check your quote and pay securely in the app\n\nWant to test Zart early? DM us \"EARLY\".\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
   "day": 37,
   "slot": 1,
   "time": "08:00",
@@ -1186,7 +1186,7 @@ window.ZART_FEED={
   "art": "a-cleaner",
   "headline": "One week.",
   "format": "Post",
-  "caption": "Zart opens to everyone next Wednesday, starting in Lekki, Victoria Island and Ikoyi.\n\nZart opens to everyone on Wednesday 20 January. Turn on post notifications.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
+  "caption": "Zart opens to everyone next Wednesday, across Lagos.\n\nZart opens to everyone on Wednesday 20 January. Turn on post notifications.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
   "day": 44,
   "slot": 1,
   "time": "08:00",
@@ -1214,7 +1214,7 @@ window.ZART_FEED={
   "kicker": "Coming 20 January",
   "headline": "What's coming.",
   "lines": [
-   "Open to everyone in Lekki, VI and Ikoyi",
+   "Open to everyone in Lagos",
    "Book an artisan in minutes",
    "Pay securely in the app"
   ],
@@ -1366,7 +1366,7 @@ window.ZART_FEED={
   "kicker": "Before you book",
   "headline": "Good to know.",
   "lines": [
-   "We cover Lekki, VI and Ikoyi",
+   "We cover all of Lagos",
    "Matched usually within a few hours",
    "You pay in the app",
    "Cancel any time before work starts"
@@ -1482,7 +1482,7 @@ window.ZART_FEED={
   "art": "a-cleaner",
   "headline": "Tomorrow.",
   "format": "Post",
-  "caption": "Zart opens to everyone tomorrow, starting in Lekki, Victoria Island and Ikoyi.\n\nZart opens to everyone on Wednesday 20 January. Turn on post notifications.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
+  "caption": "Zart opens to everyone tomorrow, across Lagos.\n\nZart opens to everyone on Wednesday 20 January. Turn on post notifications.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
   "day": 50,
   "slot": 1,
   "time": "08:00",
@@ -1513,7 +1513,7 @@ window.ZART_FEED={
   "bg": "ink",
   "kicker": "Launch",
   "headline": "Tomorrow.",
-  "sub": "Lekki, VI and Ikoyi.",
+  "sub": "Across Lagos.",
   "format": "Post",
   "caption": "Tomorrow.\n\nZart opens to everyone on Wednesday 20 January. Turn on post notifications.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
   "day": 50,
@@ -1531,7 +1531,7 @@ window.ZART_FEED={
   "art": "a-cleaner",
   "headline": "Zart is open to everyone.",
   "format": "Post",
-  "caption": "Book plumbing, electrical, carpentry and cleaning in Lekki, Victoria Island and Ikoyi.\n\nDownload Zart: link in bio.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
+  "caption": "Book plumbing, electrical, carpentry and cleaning across Lagos.\n\nDownload Zart: link in bio.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
   "day": 51,
   "slot": 1,
   "time": "08:00",
@@ -1568,7 +1568,7 @@ window.ZART_FEED={
   "bg": "ink",
   "kicker": "20 January 2027",
   "headline": "Live.",
-  "sub": "Download Zart. Lekki, VI and Ikoyi.",
+  "sub": "Download Zart. All of Lagos.",
   "format": "Post",
   "caption": "Zart is open to everyone.\n\nDownload Zart: link in bio.\n\n#Zart #Lagos #LagosHomes #Ikoyi #VictoriaIsland #LekkiPhase1",
   "day": 51,
