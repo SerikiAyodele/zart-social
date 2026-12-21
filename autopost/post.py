@@ -86,7 +86,8 @@ def publish(key, p, env, url):
     ig, token = env["IG_USER_ID"], env["IG_TOKEN"]
     params = {"caption": p.get("caption", "")}
     if p.get("style") in VIDEO_STYLES:
-        params.update(media_type="REELS", video_url=url, share_to_feed="true")
+        params.update(media_type="REELS", video_url=url, share_to_feed="true",
+                      cover_url=url[:-4] + ".png")  # cover = finished design
     else:
         params["image_url"] = url
     cid = api("POST", f"{ig}/media", token, params)["id"]
