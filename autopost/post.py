@@ -100,10 +100,11 @@ def publish(key, p, env, url):
         time.sleep(5)
     else:
         raise SystemExit(f"{key}: media still processing after 5 min")
-    mid = api("POST", f"{ig}/media_publish", token, {"creation_id": cid})["id"]
+    # Log BEFORE publishing: if the reply times out, the post may still go live,
+    # and we must never post it twice.
     with open(LOG, "a") as f:
-        f.write(f"{dt.datetime.now(LAGOS).isoformat(timespec='seconds')}\t{key}\t{mid}\n")
-    return mid
+        f.write(f"{dt.datetime.now(LAGOS).isoformat(timespec='seconds')}\t{key}\tcontainer:{cid}\n")
+    return api("POST", f"{ig}/media_publish", token, {"creation_id": cid})["id"]
 
 
 def describe(key, p, env):
